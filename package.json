@@ -1,0 +1,17 @@
+{
+  "name": "hotel-booking-system",
+  "version": "1.0.0",
+  "description": "A hotel booking system using sql and node",
+  "license": "ISC",
+  "author": "Govind Kumar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mysql2": "^3.22.4",
+    "sequelize": "^6.37.8"
+  }
+}
