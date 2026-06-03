@@ -20,6 +20,10 @@ export const Reservation = sequelize.define("Reservation", {
             key : "id"
         }
     },
+    totalAmount : {
+        type : DataTypes.FLOAT,
+        allowNull : false
+    },
     status : {
         type : DataTypes.ENUM('Pending', "confirm", "cancelled"),
         defaultValue : "=9kpending"
