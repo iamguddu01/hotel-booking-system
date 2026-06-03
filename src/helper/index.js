@@ -23,7 +23,7 @@ export const handleIncomingBody = async (req) => {
 
 export const checkUserAuth = async(req, res) =>{
     const {url} = req;
-    if(!url.startsWith("/api/hotel") && !url.startsWith("/api/hotels")){
+    if(url.startsWith("/api/users") && url.startsWith("/api/user")){
         return
     }
     const token = req.headers["authorization"];

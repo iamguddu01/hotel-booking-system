@@ -27,7 +27,7 @@ export const Room = sequelize.define("Room", {
     },
     description : {
         type : DataTypes.STRING,
-        allowNull : false
+        allowNull : true
     },
 },
 {

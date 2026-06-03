@@ -59,7 +59,7 @@ export const handleHotelRoutes = async (req, res) => {
         }),
       );
     } catch (error) {
-      console.error("Error while creating user", error);
+      console.error("Error while creating hotel", error);
       res.statusCode = 500;
       return res.end(
         JSON.stringify({
@@ -97,7 +97,7 @@ export const handleHotelRoutes = async (req, res) => {
     res.end(
       JSON.stringify({
         message: "Fetched hotel successfully",
-        data: user,
+        data: hotel,
       }),
     );
   }
